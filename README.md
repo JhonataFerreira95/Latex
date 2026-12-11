@@ -75,8 +75,6 @@ Alguns exemplos podem depender de pacotes LaTeX específicos; confira o preâmbu
 - **Modalidade:** autoinstrucional
 - **Carga horária:** 15 horas
 
-As anotações são registros pessoais de estudo. A menção ao curso identifica a referência de aprendizagem e não implica que este repositório seja produzido, patrocinado ou aprovado pela FGV.
-
 ## Licença
 
 O material original deste repositório é disponibilizado sob a licença MIT. Essa licença não se estende a materiais de terceiros, marcas ou conteúdos pertencentes à FGV ou a outros titulares.

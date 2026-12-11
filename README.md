@@ -1,4 +1,4 @@
-## Documentação de LaTeX
+# Documentação de LaTeX
 
 Este repositório reúne anotações, exemplos e documentos produzidos durante meus estudos de LaTeX. O conteúdo foi desenvolvido com base no curso autoinstrucional **LaTeX**, do **FGV Online** (nível de atualização, 15 horas). Este é um projeto pessoal de estudo e não é um material oficial nem endossado pela FGV.
 

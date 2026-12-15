@@ -14,7 +14,6 @@ Este repositório reúne anotações, exemplos e documentos produzidos durante m
 8. [Licença](#licença)
 
 ## Introdução ao LaTeX
-
 Conceitos iniciais, estrutura de documentos, formatação de texto, equações, tabelas, figuras e referências.
 
 ➡️ [Acessar o módulo de Introdução ao LaTeX](./Introdu%C3%A7%C3%A3o%20ao%20latex/README.md)

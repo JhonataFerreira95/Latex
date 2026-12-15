@@ -10,7 +10,6 @@
 ---
 
 ## Introdução ao `LaTex`
-
 > Neste módulo, vamos aprender o básico. Primeiramente, você terá contato com a história e o contexto do LaTeX. Em seguida, você aprenderá como preparar o seu ambiente de trabalho para começar a utilizar a ferramenta.
 
 ---
